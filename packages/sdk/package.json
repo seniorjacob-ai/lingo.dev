@@ -20,7 +20,7 @@
   "author": "",
   "license": "Apache-2.0",
   "dependencies": {
-    "@paralleldrive/cuid2": "^2.2.2",
+    "@paralleldrive/cuid2": "^3.0.4",
     "@replexica/spec": "workspace:*",
     "jsdom": "^25.0.1",
     "typescript": "^5.7.2",
