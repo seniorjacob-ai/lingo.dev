@@ -28,7 +28,7 @@
     "cors": "^2.8.5",
     "csv-parse": "^5.6.0",
     "csv-stringify": "^6.5.2",
-    "diff": "^7.0.0",
+    "diff": "^8.0.2",
     "dotenv": "^16.4.7",
     "express": "^4.21.2",
     "external-editor": "^3.1.0",
@@ -64,7 +64,7 @@
   },
   "devDependencies": {
     "@types/cors": "^2.8.17",
-    "@types/diff": "^6.0.0",
+    "@types/diff": "^8.0.0",
     "@types/express": "^5.0.0",
     "@types/glob": "^8.1.0",
     "@types/ini": "^4.1.1",
